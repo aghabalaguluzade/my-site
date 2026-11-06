@@ -186,7 +186,7 @@ window.onclick = e => { if (e.target == modal) modal.style.display = "none"; };
 // Form with EmailJS
 document.getElementById("contact-form").addEventListener("submit", function(e) {
     e.preventDefault();
-    emailjs.sendForm("service_zow8b2l", "template_s9tjk0c", this)
+    emailjs.sendForm("service_koomib9", "template_s9tjk0c", this)
     .then(() => {
         alert("Message sent successfully, thank you! 📧");
         this.reset();
